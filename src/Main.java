@@ -1,9 +1,15 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        System.out.printf("Hello and welcome!");
 
+
+        // Criação do objeto carro
+        Carro meuCarro = new Carro("Toyota", "Corolla", "Prata");
+        meuCarro.ligar();
+        meuCarro.ligar();
+        meuCarro.acelerar(5);
+        meuCarro.acelerar(10);
+        meuCarro.frear(2);
+        meuCarro.exibirInformacoes();
 
     }
 }
